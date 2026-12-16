@@ -24,8 +24,7 @@ Ask me about Expo native modules, media metadata (EXIF and C2PA), or offline-fir
   <a href="https://github.com/ArunKumarBhardwaj/iHateUpload"><img src="./assets/card-ihateupload.svg" alt="iHateUpload: convert HEIC, compress images and build PDFs in your browser" width="49%" /></a>
   <a href="https://github.com/ArunKumarBhardwaj/expo-media-metadata"><img src="./assets/card-expo-media-metadata.svg" alt="expo-media-metadata: native Expo module for reading image and video metadata" width="49%" /></a>
 </p>
-<p>
-  <a href="https://github.com/ArunKumarBhardwaj/rea"><img src="./assets/card-rea.svg" alt="REA: reverse engineer anything with agents" width="49%" /></a>
+<p align="center">
   <a href="https://github.com/ArunKumarBhardwaj/portfolio"><img src="./assets/card-portfolio.svg" alt="Portfolio: my personal site built with Astro" width="49%" /></a>
 </p>
 
